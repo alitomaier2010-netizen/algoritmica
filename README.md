@@ -24,6 +24,36 @@ y luego verificados con este **código de referencia** en C++.
 
 Un único `git push` actualiza ambos servidores: `origin` mantiene el `fetch` en GitHub y tiene dos `pushurl` configurados (GitHub + GitLab), según la estrategia «anti-caídas» documentada en la ACT06.
 
+## Datos institucionales
+
+- **Institución:** E.E.S.T. N.º 1 «Eduardo Ader» — Vicente López
+- **Curso:** 5.º 3.ª A-B
+- **Materia:** Laboratorio de Programación (LPR)
+- **Profesor:** Prof. York
+- **Actividad:** 9 — Práctica en papel: pensar antes de programar
+
+## Presentación de la Actividad
+
+Cuatro ejercicios de razonamiento lógico resueltos primero con diagrama de flujo y prueba de escritorio y luego verificados con código de referencia en C++.
+
+## Integrantes y roles
+
+| Integrante | Rol / tarea asignada | Aporte individual |
+|---|---|---|
+| Alexis Maier | Diagramas, pruebas de escritorio, implementación de referencia e informe | [algoritmica](https://github.com/alitomaier2010-netizen/algoritmica) |
+
+## Requisitos e instalación
+
+1. **Git** instalado para clonar el repositorio.
+2. **Editor de código** (VS Code con extensiones de C/C++, o Visual Studio Community).
+3. **Compilador g++** (MinGW-w64 / MSYS2) agregado al `PATH` del sistema.
+4. Clonar y situarse en el directorio:
+
+```bash
+git clone https://github.com/alitomaier2010-netizen/algoritmica.git
+cd algoritmica
+```
+
 ## Estructura
 
 ```
@@ -87,3 +117,5 @@ El programa ejecuta los 4 ejercicios en orden. Datos de prueba de la consigna:
   **Ej. 3:** `nickname = Rothbard`, `nivel = 5`, `esVIP = 1 (Verdadero)` → Servidor VIP.
 - **Caso B (Ej. 1):** `nota1 = 3`, `nota2 = 5` → promedio 4 → `A INTENSIFICACIÓN`.
   **Ej. 3:** `nickname = Mises`, `nivel = 2`, `esVIP = 0 (Falso)` → Servidor Estándar.
+
+**Espejo automático:** https://gitlab.com/Alitopro/algoritmica
