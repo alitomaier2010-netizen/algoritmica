@@ -1,4 +1,4 @@
-# Práctica en Papel — «Pensar antes de programar»
+﻿# Práctica en Papel — «Pensar antes de programar»
 
 **Actividad 9 — Razonamiento lógico, prueba de escritorio y diagramas de flujo** · Laboratorio de Programación (LPR) · 5.º 3.ª A-B · E.E.S.T. N.º 1 «Eduardo Ader» — Vicente López
 
@@ -19,8 +19,8 @@ y luego verificados con este **código de referencia** en C++.
 
 ## Repositorios
 
-- **GitHub (principal):** https://github.com/alitomaier2010-netizen/Actividades-2.0/tree/algoritmica
-- **GitLab (respaldo Dual-Remote):** https://gitlab.com/Alitopro/Actividades-2.0/-/tree/algoritmica
+- **GitHub (principal):** https://github.com/alitomaier2010-netizen/algoritmica
+- **GitLab (respaldo Dual-Remote):** https://gitlab.com/Alitopro/algoritmica
 
 Un único `git push` actualiza ambos servidores: `origin` mantiene el `fetch` en GitHub y tiene dos `pushurl` configurados (GitHub + GitLab), según la estrategia «anti-caídas» documentada en la ACT06.
 
