@@ -62,7 +62,7 @@ algoritmica/
 ├── LICENSE                                   licencia MIT escolar
 ├── README.md                                 portada de la actividad y explicación técnica
 ├── docs/
-│   └── InformeEEST1_LPR2026_ACT09_MaierAlexis_v1.0.0.pdf
+│   └── InformeEEST1_LPR2026_ACT09_MaierAlexis_v1.1.0.pdf
 │                                             informe APA v7 con fotos de carpeta
 ├── src/
 │   └── main.cpp                              código fuente resuelto de referencia
